@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клан Мягких Игрушек</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    
+    <header> 
+       
+        <div class="Hotbg">
+            <input type="text" name="" class="Hotbg-txt" placeholder="Введите">
+            <a href="#" class="Hotbg-btn">
+                <i class="fa fa-search"></i>
+            </a>
+        </div>
+      <div>
+            <div class="header1">
+            <img src="Image/image8.png" alt="Личный кабинет" id="profile-icon">
+            </button>
+         </div>
+            <!-- <div class="header2"></div>
+            <button class="cart-button" onclick="openCart()">
+                <img src="Image/image7.jpg" >
+                
+            </button> -->
+         
+    
+        <!-- <div class="header2"> 
+            <img src="Image/image5.png">
+        </div>-->
+
+    </header>
+    <!-- Модальное окно -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+
+            <!-- Форма авторизации -->
+            <div id="loginForm">
+                <h2>Авторизация</h2>
+                <input type="text" placeholder="Имя пользователя" required>
+                <input type="password" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+                <button class="switch-button" onclick="showRegisterForm()" >Нет аккаунта? Зарегистрируйтесь </button>
+            </div>
+
+            <!-- Форма регистрации -->
+            <div id="registerForm" style="display: none;">
+                <h2>Регистрация</h2>
+                <input type="text" placeholder="Имя пользователя" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <button type="submit">Зарегистрироваться</button>
+                <button class="switch-button" onclick="showLoginForm()">Уже есть аккаунт? Войдите</button>
+            </div>
+        </div>
+    </div>
+    <div class="slideshow-container" >
+        <div class="slide fade">
+            <img src="Image/image11.jpg" alt="Картинка 1" style="width:100%">
+        </div>
+        <div class="slide fade">
+            <img src="Image/image2.jpg" alt="Картинка 2" style="width:100%">
+        </div>
+        <div class="slide fade">
+            <img src="Image/image3.jpg" alt="Картинка 3" style="width:100%" >
+        </div>
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+    </div>
+   
+  
+    <div class="main">
+        <h1>Плюшевые игрушки</h1> <br> 
+        <h1> Рекомендуем</h1>  </br> <!-- <br>  <button class="btn-toggle">Переключатель тёмной темы</button> </br> -->
+          <div class="fotoch">
+          </div>
+          <div class= "container">
+            <div class = "card">
+                <div class = "card1">
+                    <img src='Image/image6.jpg' width="350" height="250"></img>
+                    </div>
+            <h3>Плюшевый белый заяц</h3> 
+            <div class="wrap">
+                <button class="button">Купить</a>
+              </div>
+            </div>
+
+            <div class = "card">
+                <div class = "card1">
+                    <img src='Image/image9.jpg' class="zoom-effect" width="350" height="250"></img> 
+                    
+                    </div>
+            <h3>Плюшевый медведь</h3> <button class="glow-on-hover" type="button">Купить!</button>
+             
+            </div>
+            <div class = "card">
+                <div class = "card1">
+                    <img src='Image/image10.jpg' width="350" height="250"></img>
+                    </div>
+            <h3>Плюшевая панда</h3>  
+            </div>
+            <div class = "card">
+                <div class = "card1">
+                    <img src='Image/image3.jpg' width="350" height="250"></img>
+                    </div>
+            <h3>Плюшевая змея</h3>  
+            </div>
+          </div>
+        </div> 
+        <div class="main">
+              <div class="fotoch">
+              </div>
+              <div class= "container">
+                <div class = "card">
+                    <div class = "card1">
+                        <img src='Image/image6.jpg' width="350" height="250"></img>
+                        </div>
+                <h3>Плюшевый слон</h3>
+                </div>
+    
+                <div class = "card">
+                    <div class = "card1">
+                        <img src='Image/image9.jpg' width="350" height="250"></img>
+                        </div>
+                <h3>Плюшевый утка</h3>  
+                </div>
+                <div class = "card">
+                    <div class = "card1">
+                        <img src='Image/image10.jpg' width="350" height="250"></img>
+                        </div>
+                <h3>Плюшевый Винни пух</h3>  
+                </div>
+                <div class = "card">
+                    <div class = "card1">
+                        <img src='Image/image3.jpg' width="350" height="250"></img>
+                        </div>
+                <h3>Плюшевая мышка</h3>  
+                </div>
+              </div>
+            </div> 
+    
+    
+            <div class="product"> 
+                <img src="path/to/product-image.jpg" alt="Product Image"> 
+                <h2>Product Name</h2> 
+                <p>Description of the product.</p> 
+                <p>Price: $XX.XX</p> 
+                <button>Add to Cart</button> 
+              </div> 
+              
+  
+    
+    <footer>
+        <p>&copy; 2025 Мир Мягких Игрушек</p>
+        <nav>
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#products">Продукция</a></li>
+                <li><a href="#contact">Контакты</a></li>
+                
+            </ul>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+ 
+</div>
+    
+ 
+</body>
